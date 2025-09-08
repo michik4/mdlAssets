@@ -1,0 +1,39 @@
+# Node
+node_modules/
+
+# Python
+__pycache__/
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# TypeScript
+tsconfig.json
+tsconfig.build.json
+tsconfig.esm.json
+tsconfig.node.json
+tsconfig.prod.json
+tsconfig.spec.json
+tsconfig.test.json
+tsconfig.app.json
+tsconfig.lib.json
+tsconfig.lib.prod.json
+tsconfig.lib.spec.json
+tsconfig.lib.test.json
+tsconfig.lib.esm.json
+tsconfig.lib.esm.prod.json
+tsconfig.lib.esm.spec.json
+tsconfig.lib.esm.test.json
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env*
+
+# Storages
+uploads/
